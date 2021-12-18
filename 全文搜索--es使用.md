@@ -15,3 +15,7 @@ https://packagist.org/packages/elasticsearch/elasticsearch
 进入es容器后执行，安装成功后需要重启es容器
 
 ./bin/elasticsearch-plugin install https://github.com/medcl/elasticsearch-analysis-ik/releases/download/v5.5.1/elasticsearch-analysis-ik-5.5.1.zip
+
+使用实例在：
+
+app/Http/Controllers/Home/EsController.php
