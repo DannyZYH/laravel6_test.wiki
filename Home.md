@@ -1,1 +1,1 @@
-Welcome to the laravel6_test wiki!
+该教程环境基于laradock环境
