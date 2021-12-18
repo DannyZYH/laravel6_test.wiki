@@ -18,4 +18,4 @@ https://packagist.org/packages/elasticsearch/elasticsearch
 
 使用实例在：
 
-app/Http/Controllers/Home/EsController.php
+https://github.com/DannyZYH/laravel6_test/blob/dev/app/Http/Controllers/Home/EsController.php
