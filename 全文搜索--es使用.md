@@ -1,3 +1,7 @@
+入门教程（全文搜索引擎 Elasticsearch 入门教程--阮一峰）：
+
+http://www.ruanyifeng.com/blog/2017/08/elasticsearch.html
+
 laravel安装es拓展：
 
 `composer require basemkhirat/elasticsearch`
