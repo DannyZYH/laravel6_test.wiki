@@ -2,6 +2,10 @@
 
 http://www.ruanyifeng.com/blog/2017/08/elasticsearch.html
 
+laravel使用es教程可参考：
+
+https://www.cnblogs.com/mouseleo/p/14027064.html
+
 laravel安装es拓展：
 
 `composer require basemkhirat/elasticsearch`
