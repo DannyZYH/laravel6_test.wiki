@@ -48,6 +48,9 @@ queue.php 配置文件，默认sync，即同步，需要改为redis
 ### 队列运行--demon（基于supervisor）
 到supervisor的配置文件里写`php artisan queue:work` 命令，然后重启supervisor就可以运行，队列挂了会自动重启
 
+### 队列使用-基于rabbitmq
+
+
 ### 队列监控（挖坑，未填）
 
 ## 任务调度
